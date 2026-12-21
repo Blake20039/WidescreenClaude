@@ -10,10 +10,10 @@ Each fix is built and tested on a **7680x2160 (32:9)** monitor and also checked 
 
 ## Fixes
 
-| Game | Folder | Status |
-|------|--------|--------|
-| Rayman Raving Rabbids (Steam) | [`Rayman Raving Rabbids Widescreen Fix`](Rayman%20Raving%20Rabbids%20Widescreen%20Fix/) | Released |
-| Bad Day L.A. | *coming soon* | Planned |
+| Game | Download | Status |
+|------|----------|--------|
+| Rayman Raving Rabbids (Steam) | [rayman-v1.0](https://github.com/Blake20039/WidescreenClaude/releases/tag/rayman-v1.0) | Released |
+| Bad Day L.A. (PC v1.1.0) | [badday-v1.0](https://github.com/Blake20039/WidescreenClaude/releases/tag/badday-v1.0) | Released |
 | No One Lives Forever 2 | *coming soon* | Planned |
 
 More games will be added over time.
@@ -32,7 +32,7 @@ More games will be added over time.
 
 ## Building from source
 
-Source code for each fix is in its `Source code` folder. Most fixes are 32-bit DLLs built with **Visual Studio 2022 Build Tools**. Open an x86 developer command prompt in that folder and run `build.bat`.
+Source code for each fix is in the `Source code` folder inside its release zip. Most fixes are 32-bit DLLs built with **Visual Studio 2022 Build Tools**. Open an x86 developer command prompt in that folder and run `build.bat`.
 
 ## Reporting problems
 
@@ -44,4 +44,5 @@ Open an issue with:
 ## Credits
 
 - Made with Claude (Anthropic) in Claude Code
+- Some fixes include third-party tools such as [dgVoodoo2](http://dege.freeweb.hu/) and [Ultimate ASI Loader](https://github.com/ThirteenAG/Ultimate-ASI-Loader); each fix's README credits them.
 - All games belong to their respective owners. This repository contains only fix files, no game files.
