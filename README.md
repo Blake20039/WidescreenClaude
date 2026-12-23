@@ -12,10 +12,10 @@ Each fix is built and tested on a **7680x2160 (32:9)** monitor and also checked 
 
 | Game | Download | Status |
 |------|----------|--------|
-| Rayman Raving Rabbids (Steam) | [rayman-v1.0](https://github.com/Blake20039/WidescreenClaude/releases/tag/rayman-v1.0) | Released |
+| Rayman Raving Rabbids (Steam, GOG) | [rayman-v1.0](https://github.com/Blake20039/WidescreenClaude/releases/tag/rayman-v1.0) | Released |
 | Bad Day L.A. (PC v1.1.0) | [badday-v1.0](https://github.com/Blake20039/WidescreenClaude/releases/tag/badday-v1.0) | Released |
 | No One Lives Forever 2 (PC v1.3 + NOLF2 Modernizer Beta 2) | [nolf2-v1.0](https://github.com/Blake20039/WidescreenClaude/releases/tag/nolf2-v1.0) | Released |
-| Thrillville: Off the Rails (Steam) | [thrillville-v1.0](https://github.com/Blake20039/WidescreenClaude/releases/tag/thrillville-v1.0) | Released |
+| Thrillville: Off the Rails (Steam, GOG) | [thrillville-v1.0](https://github.com/Blake20039/WidescreenClaude/releases/tag/thrillville-v1.0) | Released |
 
 More games will be added over time.
 
