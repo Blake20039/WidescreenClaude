@@ -17,6 +17,7 @@ Each fix is built and tested on a **7680x2160 (32:9)** monitor and also checked 
 | Rayman Raving Rabbids (Steam, GOG) | [rayman-v1.0](https://github.com/Blake20039/WidescreenClaude/releases/tag/rayman-v1.0) | Released |
 | Thrillville: Off the Rails (Steam, GOG) | [thrillville-v1.0](https://github.com/Blake20039/WidescreenClaude/releases/tag/thrillville-v1.0) | Released |
 | Madagascar (PC, 2005) | [madagascar-v1.0](https://github.com/Blake20039/WidescreenClaude/releases/tag/madagascar-v1.0) | Released |
+| Legacy of Kain: Soul Reaver (Steam) | [soulreaver-v1.0](https://github.com/Blake20039/WidescreenClaude/releases/tag/soulreaver-v1.0) | Released |
 
 More games will be added over time.
 
