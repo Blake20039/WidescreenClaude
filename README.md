@@ -6,6 +6,8 @@ Each fix is built and tested on a **7680x2160 (32:9)** monitor and also checked 
 
 **Downloads, features and changes for each fix are on the [Releases](https://github.com/Blake20039/WidescreenClaude/releases) page.**
 
+Some of the fixes are also on PCGamingWiki: [one_nut's profile](https://community.pcgamingwiki.com/profile/13816-one_nut/).
+
 ---
 
 ## Fixes
