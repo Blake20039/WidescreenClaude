@@ -20,7 +20,7 @@ Each fix is built and tested on a **7680x2160 (32:9)** monitor and also checked 
 | Legacy of Kain: Soul Reaver (Steam) | [soulreaver-v1.0](https://github.com/Blake20039/WidescreenClaude/releases/tag/soulreaver-v1.0) | Released |
 | Family Guy: Back to the Multiverse (Steam) | [familyguy-v1.0](https://github.com/Blake20039/WidescreenClaude/releases/tag/familyguy-v1.0) | Released |
 | Impossible Creatures (Steam) | [impossiblecreatures-v1.1](https://github.com/Blake20039/WidescreenClaude/releases/tag/impossiblecreatures-v1.1) | Released |
-| The Lord of the Rings: War in the North – Legacy Edition (Steam) | – | Coming soon |
+| The Lord of the Rings: War in the North – Legacy Edition (Steam) | [warinthenorth-v1.0](https://github.com/Blake20039/WidescreenClaude/releases/tag/warinthenorth-v1.0) | Released |
 
 More games will be added over time.
 
